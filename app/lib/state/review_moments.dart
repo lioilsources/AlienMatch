@@ -5,9 +5,8 @@ import 'package:path_provider/path_provider.dart';
 
 import '../telemetry/telemetry_dictionary.dart';
 
-/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`); null
-/// until the app is on the App Store.
-const String? kAppStoreId = null;
+/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`).
+const String? kAppStoreId = '6833257662';
 
 /// Whether "Rate the app" has a store page to open: iOS needs the id, the
 /// web has no store page.
