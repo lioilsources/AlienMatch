@@ -219,5 +219,9 @@
   "olderFace": "Older face",
   "statsTitle": "Anonymous statistics",
   "statsBody": "Which screens and features are used, to improve the app. Not linked to your account: nothing from your profile, walls or signal. Turning it off deletes unsent records.",
-  "@statsTitle": {"description": "Settings switch for the anonymous usage statistics (ol1n_telemetry). Shown only in builds that can send them."}
+  "@statsTitle": {"description": "Settings switch for the anonymous usage statistics (ol1n_telemetry). Shown only in builds that can send them."},
+  "rateApp": "Rate the app",
+  "@rateApp": {
+    "description": "Settings row that opens the app page in the App Store or Google Play to rate it"
+  }
 }

@@ -86,5 +86,10 @@ final appDictionary = TelemetryDictionary(
     'account_delete': {
       'result': const EnumProp({'ok', 'cancel', 'error'}),
     },
+    // Sent by ol1n_liveops through `Telemetry.track`.
+    ...TelemetryDictionary.liveOps(
+      coreActions: {'wave_sent'},
+      moments: {'wave_match'},
+    ),
   },
 );

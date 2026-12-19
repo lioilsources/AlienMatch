@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../../api/api.dart';
 import '../../design/space.dart';
 import '../../l10n/app_localizations.dart';
 import '../../state/app_state.dart';
+import '../../state/review_moments.dart';
 import '../places/places_screen.dart';
 import 'faces_screen.dart';
 import 'flyby_tile.dart';
@@ -127,6 +129,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
         ),
         const Divider(height: 32),
         const FlybyTile(),
+        // Opens the store page, never the native review dialog.
+        if (canOpenStorePage) ...[
+          const Divider(height: 32),
+          ListTile(
+            key: const Key('rateApp'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.rate_review_outlined),
+            title: Text(l.rateApp),
+            onTap: Ol1nLiveOps.review.openStorePage,
+          ),
+        ],
         // A build without the statistics key cannot send anything: no switch.
         if (Telemetry.isConfigured) ...[
           const Divider(height: 32),

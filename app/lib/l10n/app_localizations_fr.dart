@@ -575,4 +575,7 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get statsBody =>
       'Quels écrans et fonctions sont utilisés, pour améliorer l\'appli. Non liées à ton compte : rien de ton profil, de tes murs ni de ton signal. Les désactiver supprime les données non envoyées.';
+
+  @override
+  String get rateApp => 'Noter l\'app';
 }

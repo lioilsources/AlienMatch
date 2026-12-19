@@ -568,4 +568,7 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get statsBody =>
       'Które ekrany i funkcje są używane, aby ulepszyć aplikację. Nie są powiązane z twoim kontem: nic z profilu, ścian ani sygnału. Wyłączenie usuwa niewysłane wpisy.';
+
+  @override
+  String get rateApp => 'Oceń aplikację';
 }

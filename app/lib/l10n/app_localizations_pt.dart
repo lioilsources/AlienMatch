@@ -571,4 +571,7 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get statsBody =>
       'Que ecrãs e funções são usados, para melhorar a app. Não estão ligadas à tua conta: nada do teu perfil, murais ou sinal. Desligar apaga os registos não enviados.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }

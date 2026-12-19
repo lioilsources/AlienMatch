@@ -176,5 +176,6 @@
   "dislikesHidden": "Gerade zeigen wir nur das Gute. Der Rest kommt zurück, wenn du mehr Energie hast.",
   "olderFace": "Älteres Gesicht",
   "statsTitle": "Anonyme Statistik",
-  "statsBody": "Welche Bildschirme und Funktionen genutzt werden, um die App zu verbessern. Nicht mit deinem Konto verknüpft: nichts aus Profil, Wänden oder Signal. Ausschalten löscht nicht gesendete Einträge."
+  "statsBody": "Welche Bildschirme und Funktionen genutzt werden, um die App zu verbessern. Nicht mit deinem Konto verknüpft: nichts aus Profil, Wänden oder Signal. Ausschalten löscht nicht gesendete Einträge.",
+  "rateApp": "App bewerten"
 }

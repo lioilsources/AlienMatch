@@ -572,4 +572,7 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get statsBody =>
       'Qué pantallas y funciones se usan, para mejorar la app. No están vinculadas a tu cuenta: nada de tu perfil, muros ni señal. Al desactivarlas se borran los registros no enviados.';
+
+  @override
+  String get rateApp => 'Valorar la app';
 }
