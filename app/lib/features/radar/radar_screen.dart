@@ -7,6 +7,7 @@ import '../../api/api.dart';
 import '../../design/space.dart';
 import '../../l10n/app_localizations.dart';
 import '../../state/app_state.dart';
+import '../../state/review_moments.dart';
 import '../stars/stars_screen.dart';
 import 'flyby_strip.dart';
 
@@ -306,6 +307,7 @@ class _PlanetViewState extends State<PlanetView>
     messenger.showSnackBar(
       SnackBar(content: Text(text, key: const Key('waveResult'))),
     );
+    reviewAfterWave(result);
   }
 
   void _detail(BuildContext context, Planet p) {

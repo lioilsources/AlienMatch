@@ -18,6 +18,7 @@ import 'features/onboarding/welcome_screen.dart';
 import 'l10n/app_localizations.dart';
 import 'state/app_state.dart';
 import 'state/face_album.dart';
+import 'state/review_moments.dart';
 import 'telemetry/app_screens.dart';
 import 'telemetry/telemetry_dictionary.dart';
 
@@ -26,6 +27,7 @@ void main() {
   WidgetsFlutterBinding.ensureInitialized();
   final tokens = SecureTokenStore();
   unawaited(_startTelemetry(tokens));
+  unawaited(startReviewPrompt());
   final state = AppState(
     api: Api(),
     tokens: tokens,

@@ -572,4 +572,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get statsBody =>
       'Which screens and features are used, to improve the app. Not linked to your account: nothing from your profile, walls or signal. Turning it off deletes unsent records.';
+
+  @override
+  String get rateApp => 'Rate the app';
 }

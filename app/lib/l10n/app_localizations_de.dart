@@ -573,4 +573,7 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get statsBody =>
       'Welche Bildschirme und Funktionen genutzt werden, um die App zu verbessern. Nicht mit deinem Konto verknüpft: nichts aus Profil, Wänden oder Signal. Ausschalten löscht nicht gesendete Einträge.';
+
+  @override
+  String get rateApp => 'App bewerten';
 }

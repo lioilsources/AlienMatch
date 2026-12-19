@@ -176,5 +176,6 @@
   "dislikesHidden": "Per ora mostriamo solo il lato bello. Il resto torna quando avrai più energia.",
   "olderFace": "Volto precedente",
   "statsTitle": "Statistiche anonime",
-  "statsBody": "Quali schermate e funzioni vengono usate, per migliorare l'app. Non collegate al tuo account: niente dal profilo, dai muri o dal segnale. Disattivarle cancella i dati non inviati."
+  "statsBody": "Quali schermate e funzioni vengono usate, per migliorare l'app. Non collegate al tuo account: niente dal profilo, dai muri o dal segnale. Disattivarle cancella i dati non inviati.",
+  "rateApp": "Valuta l'app"
 }

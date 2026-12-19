@@ -176,5 +176,6 @@
   "dislikesHidden": "Teraz pokazujemy tylko dobre rzeczy. Reszta wróci, gdy będziesz mieć więcej energii.",
   "olderFace": "Starsza twarz",
   "statsTitle": "Anonimowe statystyki",
-  "statsBody": "Które ekrany i funkcje są używane, aby ulepszyć aplikację. Nie są powiązane z twoim kontem: nic z profilu, ścian ani sygnału. Wyłączenie usuwa niewysłane wpisy."
+  "statsBody": "Które ekrany i funkcje są używane, aby ulepszyć aplikację. Nie są powiązane z twoim kontem: nic z profilu, ścian ani sygnału. Wyłączenie usuwa niewysłane wpisy.",
+  "rateApp": "Oceń aplikację"
 }

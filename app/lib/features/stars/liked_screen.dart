@@ -5,6 +5,7 @@ import '../../api/api.dart';
 import '../../design/space.dart';
 import '../../l10n/app_localizations.dart';
 import '../../state/app_state.dart';
+import '../../state/review_moments.dart';
 
 /// Aliens whose face I liked. A wave still goes through the radar: only
 /// people the mood matrix lets through right now can be waved at.
@@ -45,6 +46,7 @@ class _LikedScreenState extends State<LikedScreen> {
     messenger.showSnackBar(
       SnackBar(content: Text(text, key: const Key('waveResult'))),
     );
+    reviewAfterWave(result);
   }
 
   @override

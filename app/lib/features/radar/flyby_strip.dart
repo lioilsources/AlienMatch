@@ -5,6 +5,7 @@ import '../../design/space.dart';
 import '../../flyby/controller.dart';
 import '../../flyby/protocol.dart';
 import '../../l10n/app_localizations.dart';
+import '../../state/review_moments.dart';
 
 String contactEmoji(String kind) => switch (kind) {
   'vehicle' => '🚋',
@@ -57,14 +58,20 @@ class FlybyStrip extends StatelessWidget {
                     onPressed: () => flyby
                         .wave(e)
                         .then(
-                          (_) => Telemetry.track('wave_send', {
-                            'source': 'flyby',
-                            'result': 'sent',
-                          }),
-                          onError: (Object _) => Telemetry.track('wave_send', {
-                            'source': 'flyby',
-                            'result': 'error',
-                          }),
+                          (_) {
+                            Telemetry.track('wave_send', {
+                              'source': 'flyby',
+                              'result': 'sent',
+                            });
+                            reviewAfterWave('sent');
+                          },
+                          onError: (Object _) {
+                            Telemetry.track('wave_send', {
+                              'source': 'flyby',
+                              'result': 'error',
+                            });
+                            reviewAfterWave('error');
+                          },
                         ),
                   ),
                 ),

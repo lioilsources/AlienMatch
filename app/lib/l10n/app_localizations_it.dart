@@ -570,4 +570,7 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get statsBody =>
       'Quali schermate e funzioni vengono usate, per migliorare l\'app. Non collegate al tuo account: niente dal profilo, dai muri o dal segnale. Disattivarle cancella i dati non inviati.';
+
+  @override
+  String get rateApp => 'Valuta l\'app';
 }
