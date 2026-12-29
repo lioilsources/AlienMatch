@@ -27,7 +27,9 @@ services:
     networks: [alienmatch]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U alienmatch -d alienmatch"]
-      interval: 10s
+      interval: 30s
+      start_interval: 2s
+      start_period: 60s
       timeout: 5s
       retries: 10
     mem_limit: 192m
